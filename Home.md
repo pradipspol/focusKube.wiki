@@ -2,7 +2,7 @@ Welcome to the k8-explorer wiki!
 
 # How to Sing in to Azure / AKS And Load K8s Cluster Contexts to See K8s resources
 
- Step 1: On Left Sidebar, you will see Azure / AKS Section. Click on `+` button in front of it.
+* Step 1: On Left Sidebar, you will see Azure / AKS Section. Click on `+` button in front of it.
 
 <img width="351" height="352" alt="image" src="https://github.com/user-attachments/assets/2ef65842-3ce5-496e-8aa1-9ddcb1aef118" />
 
