@@ -1,6 +1,6 @@
 Welcome to the k8-explorer wiki!
 
-#How to Sign in to AWS/KES And Load K8s Cluster Contexts to See K8s resources.
+# How to Sign in to AWS/KES And Load K8s Cluster Contexts to See K8s resources.
 
 Step 1: On Left Sidebar, you will see AWS / EKS Section. Click on `+` button in front of it.
 
