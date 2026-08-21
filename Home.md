@@ -12,7 +12,7 @@ Step 2: Select your authentication method (SSO / Access Key & Secret / IAM Role)
 
 Fill remaining details and Click Save AWS Connection.
 
-<img width="1915" height="718" alt="image" src="https://github.com/user-attachments/assets/5f739f92-5d8a-45e1-b418-8502d2fa1d10" />
+<img alt="image" src="https://github.com/user-attachments/assets/5f739f92-5d8a-45e1-b418-8502d2fa1d10" />
 
 Step 3: Once authenticated, you will see your region under AWS / KES. For ex. us-east-1.
 
